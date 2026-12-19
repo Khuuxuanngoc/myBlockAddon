@@ -1,10 +1,10 @@
 {
   "name": "myBlock Addons",
   "addonId": "myblock-addon",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "minAppVersion": "2.6.0",
   "maxAppVersion": "2.99.99",
   "rendererBundleUrl": "mkeblock-addons-renderer.js",
   "sha256": "9956bfffdce5662c0fae2a969dbbe8506f80059e144376486383a5a7aac8ad32",
-  "notes": "OTA update v1.0.2"
+  "notes": "OTA update v1.0.4"
 }
